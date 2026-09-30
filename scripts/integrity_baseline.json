@@ -1,0 +1,206 @@
+{
+  "APK/core/__init__.py": {
+    "sha256": "c46764efd03bdeb131506fea96b5886fc78db6211a6614364177e89bd86bfb8d",
+    "size": 746
+  },
+  "APK/core/config_manager.py": {
+    "sha256": "77bedfc739ab23d05afb82934a9fc5617099c9d7551bdbaa108915c6ba98e19a",
+    "size": 51
+  },
+  "APK/core/disabled_persons_guarantee.py": {
+    "sha256": "d7511467bfb56b3b06df40e5611934ddaf12896419fda42c622002319f3911c4",
+    "size": 122
+  },
+  "APK/core/enterprise_income_tax_system.py": {
+    "sha256": "dc889631e25277c707774b3b8f0b04a3b0a52eaca86b1f7fbd5958f335003d0d",
+    "size": 109
+  },
+  "APK/core/excel_cleaner.py": {
+    "sha256": "17e12b3f098004a0bfa11a83c99ec39a2220dd915fe7caa775873106e979ced9",
+    "size": 52
+  },
+  "APK/core/exceptions.py": {
+    "sha256": "8e229390b72db834a5a8ea03a6946af556bc4036e0a0a227afe06b066f33cd64",
+    "size": 131
+  },
+  "APK/core/fill_worksheet.py": {
+    "sha256": "b6c5174b8d6ed1bf920cc5251c4757f1d309470d6ce6a5aea9ac9c25fec1fe45",
+    "size": 54
+  },
+  "APK/core/fixed_asset_rd_deduction.py": {
+    "sha256": "595d059c1066f1e49d5815dc2d2a910272874826238a853ed6da7039d2fee939",
+    "size": 209
+  },
+  "APK/core/loss_carryforward.py": {
+    "sha256": "0fcb66da3b012ea1b61068996e439d2f058c2eb096c8cb822cc3899e6abe9c77",
+    "size": 101
+  },
+  "APK/core/tax_adjustment.py": {
+    "sha256": "01b3bccadac9760346544ae5d7355d133915609eb9956118822b2c1b0a1023b5",
+    "size": 63
+  },
+  "APK/core/tax_calculator.py": {
+    "sha256": "e3cfcfc6d27ead7d06c4f1bbf7dac171a46eccc8b0b00a5bdb957af9f84d1146",
+    "size": 63
+  },
+  "APK/utils/__init__.py": {
+    "sha256": "93aff311cb733310c26c77b89c592a8f59f37ac502077ccdb883597def8ccf07",
+    "size": 72
+  },
+  "APK/utils/helpers.py": {
+    "sha256": "9200de82479292e7ecff3aa453e44d4e093a0088220d5dfdc98833c1a8223cd6",
+    "size": 118
+  },
+  "APK/workflow.py": {
+    "sha256": "8f54640e8f3e7d7ebdf210a1466cef35e941376a047fc4986de7eee6219e2ac2",
+    "size": 18402
+  },
+  "tax_core/__init__.py": {
+    "sha256": "b3bfa955f9c4f855b0562dcbaf9be8252dd8914002ad564b64a4a9e07854672e",
+    "size": 395
+  },
+  "tax_core/calculators/__init__.py": {
+    "sha256": "8fe6b77bc2297759704db3ef74349cfc143df5e3d54fa8471cc3843b27e9add5",
+    "size": 589
+  },
+  "tax_core/calculators/disabled_persons_guarantee.py": {
+    "sha256": "3e7163734f85427d91508c73ff7ab561f6d2e395dd93174c6fa7eeb599bdd3c2",
+    "size": 7503
+  },
+  "tax_core/calculators/enterprise_income_tax.py": {
+    "sha256": "28b7e09c0e1c46845c22649f4c7cbb7b7a64a9b3e4aeaa074d3e91a1d9544b00",
+    "size": 46594
+  },
+  "tax_core/calculators/fixed_asset_rd.py": {
+    "sha256": "9a38f82f106f2965b60245c9cf9981c7fe714fa1b274d8a92406bf0577681212",
+    "size": 48642
+  },
+  "tax_core/calculators/loss_carryforward.py": {
+    "sha256": "2b27537df14d07ab2c8e3b77f4f6fed9acf64ab40bcb0dcfb8b3731ee3eaa7b7",
+    "size": 29914
+  },
+  "tax_core/calculators/tax_adjustment.py": {
+    "sha256": "d3e3b7eea3b414bd226592fe3cbf95cf916c6ac73c19d87b3dff91f8a8931dca",
+    "size": 23405
+  },
+  "tax_core/calculators/tax_calculator.py": {
+    "sha256": "b93470481e14c2336933f3b8a68c15b16cfead6339050221a9b50cebabc77c53",
+    "size": 22290
+  },
+  "tax_core/config/__init__.py": {
+    "sha256": "77bedfc739ab23d05afb82934a9fc5617099c9d7551bdbaa108915c6ba98e19a",
+    "size": 51
+  },
+  "tax_core/config/manager.py": {
+    "sha256": "d63da0474bde535a222a82815ec60c0d17f2fd1e5b0b0a100a501a1eb5c138c3",
+    "size": 15792
+  },
+  "tax_core/config/validator.py": {
+    "sha256": "78178175649826d73a34310a8876e59bdd731782fd0e9d111048bc730ed00592",
+    "size": 2896
+  },
+  "tax_core/exceptions.py": {
+    "sha256": "34ddcad7dbd5376ebff2ca4ddd541e44624cd62a56a977a64ca4007fc8ee080a",
+    "size": 3379
+  },
+  "tax_core/helpers.py": {
+    "sha256": "6b60cee3268cf9b1eddc644f2784b615d1167c00777257c59f2c2b9ecbf37bea",
+    "size": 10731
+  },
+  "tax_core/io/__init__.py": {
+    "sha256": "eb08069374fd15b617fc5d50b01f2127f0240fbf258fe6b0f2c1fab0e5344af5",
+    "size": 106
+  },
+  "tax_core/io/excel_cleaner.py": {
+    "sha256": "0179ce4d394c14298bc269092c23bbdfe2e36ebac833a6a84139fb986be81dd0",
+    "size": 47714
+  },
+  "tax_core/io/fill_worksheet.py": {
+    "sha256": "70408bf7ad14d691fba18f1974b3fe9187590dcbfdbc1b28aa449381b7c678ae",
+    "size": 31035
+  },
+  "tax_core/models.py": {
+    "sha256": "0b9b66e54787edf144a1495d81213585851db0dbef95718180ada8627481d65c",
+    "size": 7124
+  },
+  "tax_core/review.py": {
+    "sha256": "a42f1a28b6cdeeedc094767bbe0c2713d9ef6892d073a954413132a39bf94dee",
+    "size": 4472
+  },
+  "自动化工具/constants.py": {
+    "sha256": "da00d0a83e355c7aa45d9e4085e9e8f72fb5ac2e4850d8f12c14e217339deb6b",
+    "size": 2681
+  },
+  "自动化工具/core/__init__.py": {
+    "sha256": "a029aa8ca5eb0574722cc304076770b4354475d28c09697bbfa5f73b6a7baecb",
+    "size": 1028
+  },
+  "自动化工具/core/config_manager.py": {
+    "sha256": "77bedfc739ab23d05afb82934a9fc5617099c9d7551bdbaa108915c6ba98e19a",
+    "size": 51
+  },
+  "自动化工具/core/disabled_persons_guarantee.py": {
+    "sha256": "d7511467bfb56b3b06df40e5611934ddaf12896419fda42c622002319f3911c4",
+    "size": 122
+  },
+  "自动化工具/core/enterprise_income_tax_system.py": {
+    "sha256": "dc889631e25277c707774b3b8f0b04a3b0a52eaca86b1f7fbd5958f335003d0d",
+    "size": 109
+  },
+  "自动化工具/core/excel_cleaner.py": {
+    "sha256": "17e12b3f098004a0bfa11a83c99ec39a2220dd915fe7caa775873106e979ced9",
+    "size": 52
+  },
+  "自动化工具/core/exceptions.py": {
+    "sha256": "8e229390b72db834a5a8ea03a6946af556bc4036e0a0a227afe06b066f33cd64",
+    "size": 131
+  },
+  "自动化工具/core/fill_worksheet.py": {
+    "sha256": "b6c5174b8d6ed1bf920cc5251c4757f1d309470d6ce6a5aea9ac9c25fec1fe45",
+    "size": 54
+  },
+  "自动化工具/core/fixed_asset_rd_deduction.py": {
+    "sha256": "e0216a408a52df55109289056f6b748c54472a3ac36411beeeb54ff52a2528f4",
+    "size": 456
+  },
+  "自动化工具/core/loss_carryforward.py": {
+    "sha256": "d66f50fbef12e358fd0521ec9faec831653ba511466c3bae02181318adc4f8f9",
+    "size": 186
+  },
+  "自动化工具/core/path_init.py": {
+    "sha256": "97add95e6224e3abdf11d8386cf887e46ef2571502444071aa0c061957a975b7",
+    "size": 44
+  },
+  "自动化工具/core/tax_adjustment.py": {
+    "sha256": "40cdd945bc19c87979f8cc08c78db36ecf901612d6c0958011036131ce06cfd9",
+    "size": 88
+  },
+  "自动化工具/core/tax_calculator.py": {
+    "sha256": "e3cfcfc6d27ead7d06c4f1bbf7dac171a46eccc8b0b00a5bdb957af9f84d1146",
+    "size": 63
+  },
+  "自动化工具/main.py": {
+    "sha256": "c94c27e7823155c427e6632efdfc94b4357cc632754f286725d03afa71ca22e3",
+    "size": 3026
+  },
+  "自动化工具/serializers.py": {
+    "sha256": "dfe9ec7ca1597299b02e39416d3e949a6429bc6baa1e0d75c09c324c8e2b6151",
+    "size": 8447
+  },
+  "自动化工具/utils/__init__.py": {
+    "sha256": "2c8407c2dc45b658576773b75166b605aea46bfa7e30e4bbcb52249e06991f34",
+    "size": 321
+  },
+  "自动化工具/utils/helpers.py": {
+    "sha256": "df2f1d2f807ac75b21c81a0cdf8085d14e756aec6907f897bec38ee9ce68b53f",
+    "size": 129
+  },
+  "自动化工具/utils/resource_path.py": {
+    "sha256": "16c7b2139a9285f08e404ad5402c168e537d738cf7c59da0318067e268d91572",
+    "size": 6338
+  },
+  "自动化工具/workflow.py": {
+    "sha256": "917195ef53e5dd2c397efe410ede21ae194aa08d0941ca9fdff265df301e7f7d",
+    "size": 17942
+  }
+}

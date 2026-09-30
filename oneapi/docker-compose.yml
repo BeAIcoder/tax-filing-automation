@@ -1,0 +1,41 @@
+services:
+  oneapi:
+    image: justsong/one-api:latest
+    container_name: one-api
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - TZ=Asia/Shanghai
+      - SYNC_FREQUENCY=60
+      - REDIS_CONN_STRING=redis://redis:6379
+      - SESSION_SECRET=oneapi_session_secret_change_me
+    volumes:
+      - ./data/oneapi:/data
+    depends_on:
+      redis:
+        condition: service_healthy
+
+  redis:
+    image: redis:7
+    container_name: one-api-redis
+    restart: always
+    volumes:
+      - ./data/redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+# =====================================================================
+# Docker Desktop WSL2 端口转发已知问题：
+#   通过 localhost:3000 访问时，大文件（CSS/JS）传输会超时挂起
+#   解决方案：通过 WSL2 内部 IP 直连访问
+#
+#   获取 WSL2 IP：wsl -e hostname -I
+#   访问地址：http://<WSL2_IP>:3000
+#   例如：http://127.0.0.1:3000
+#
+# 默认登录：root / 123456
+# =====================================================================

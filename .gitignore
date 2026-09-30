@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+venv_build/
+**/venv_build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.ruff_cache/
+.codebuddy/
+.codeartsdoer/
+.arts/
+.mimosa/
+.workbuddy/
+.zcode/
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+
+# Environment & Secrets
+.env
+!.env.example
+**/credentials.json
+**/service-account*.json
+**/*.pem
+**/*.key
+**/secrets.yaml
+**/secrets.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files
+# 生成的底稿目录整体为业务数据（底稿 xlsx/调整报告/核对明细/运行追踪），
+# 仅保留 .gitkeep 占位
+生成的底稿/*
+!生成的底稿/.gitkeep
+*.log
+财税专家审核报告*.txt
+
+# 业务数据文件（APK/templates/底稿模板.xlsx 等，绝不入 git）
+*.xlsx
+*.xls
+*.xlsm
+*.pdf
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# 运行输出目录
+output/
+**/output/
+
+# one-api/new-api 网关本地数据卷（docker-compose volumes: ./data ./logs）
+newapi/data/
+newapi/logs/
+oneapi/data/
+oneapi/logs/
